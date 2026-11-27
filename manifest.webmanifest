@@ -1,0 +1,26 @@
+{
+  "name": "Parlons sûreté · Bomboré",
+  "short_name": "Sûreté",
+  "description": "Micro-formation conversationnelle à la sûreté du site de Bomboré.",
+  "lang": "fr",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#edf2f3",
+  "theme_color": "#003b4d",
+  "icons": [
+    {
+      "src": "./assets/logo-departement.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./assets/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ]
+}

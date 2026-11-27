@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#003b4d">
+    <meta name="description" content="Micro-formation conversationnelle à la sûreté du site de Bomboré.">
+    <title>Parlons sûreté</title>
+    <link rel="manifest" href="./manifest.webmanifest">
+    <link rel="icon" href="./assets/logo-departement.png" type="image/png">
+    <link rel="stylesheet" href="./css/variables.css">
+    <link rel="stylesheet" href="./css/messagerie.css">
+    <link rel="stylesheet" href="./css/composants.css">
+  </head>
+  <body>
+    <main id="accueil" class="accueil">
+      <section class="accueil-contenu" aria-labelledby="titre-accueil">
+        <div class="marque">
+          <img class="logo-orezone" src="./assets/logo-orezone.jpg" alt="Orezone">
+          <span>Induction Sûreté<br>Bomboré</span>
+        </div>
+        <img class="logo-departement logo-departement-grand" src="./assets/logo-departement.png" alt="Emblème du Département Sûreté Orezone">
+        <h1 id="titre-accueil">Parlons sûreté</h1>
+        <p class="accueil-intro">Christian, du Département Sûreté, vous attend pour une conversation pratique.</p>
+        <dl class="resume-formation">
+          <div><dt>Format</dt><dd>9 courtes leçons</dd></div>
+          <div><dt>Durée</dt><dd>Environ 20 minutes</dd></div>
+          <div><dt>Progression</dt><dd id="progression-accueil">Pas encore commencée</dd></div>
+        </dl>
+        <button id="bouton-demarrer" class="bouton-principal" type="button">Démarrer la conversation</button>
+        <button id="bouton-recommencer" class="bouton-secondaire bouton-cache" type="button">Recommencer</button>
+        <p class="confidentialite">Vos réponses restent uniquement sur cet appareil.</p>
+      </section>
+    </main>
+
+    <section id="application" class="application" hidden aria-label="Formation conversationnelle">
+      <header class="entete">
+        <button id="ouvrir-menu" class="bouton-icone" type="button" aria-label="Ouvrir le menu des leçons" title="Leçons">
+          <span aria-hidden="true">☰</span>
+        </button>
+        <img class="logo-departement" src="./assets/logo-departement.png" alt="Département Sûreté Orezone">
+        <div class="identite">
+          <strong>Christian · Département Sûreté</strong>
+          <span><i class="pastille-en-ligne"></i> en ligne</span>
+        </div>
+        <button id="accelerer" class="bouton-texte" type="button" aria-pressed="false">Accélérer</button>
+      </header>
+
+      <div class="barre-progression" aria-label="Progression de la formation">
+        <span id="progression-barre"></span>
+      </div>
+
+      <div id="fil" class="fil" aria-live="polite" aria-relevant="additions"></div>
+      <div id="zone-frappe" class="zone-frappe" hidden>
+        <div class="bulle bulle-christian frappe" aria-label="Christian écrit">
+          <span></span><span></span><span></span>
+        </div>
+      </div>
+      <div id="reponses" class="reponses" aria-label="Réponses possibles"></div>
+    </section>
+
+    <div id="voile-menu" class="voile" hidden></div>
+    <aside id="menu-lecons" class="menu-lecons" aria-label="Menu des leçons" aria-hidden="true" inert>
+      <header>
+        <h2>Les leçons</h2>
+        <button id="fermer-menu" class="bouton-icone" type="button" aria-label="Fermer le menu" title="Fermer">×</button>
+      </header>
+      <nav id="liste-lecons" aria-label="Navigation entre les leçons"></nav>
+    </aside>
+
+    <section id="resultats" class="resultats" hidden aria-labelledby="titre-resultats"></section>
+    <noscript>Cette formation nécessite JavaScript pour faire fonctionner la conversation.</noscript>
+    <script type="module" src="./js/main.js"></script>
+  </body>
+</html>

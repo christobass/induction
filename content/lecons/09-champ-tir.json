@@ -1,0 +1,68 @@
+{
+  "id": "09-champ-tir",
+  "numero": 6,
+  "titre": "Le champ de tir voisin",
+  "debut": "tir-1",
+  "noeuds": [
+    {
+      "id": "tir-1",
+      "type": "message",
+      "de": "christian",
+      "texte": "Dans la matinée, vous entendez des tirs et de fortes explosions à proximité du site.",
+      "etiquette": "scenario",
+      "suivant": "tir-2",
+      "source": {"diapo": 15}
+    },
+    {
+      "id": "tir-2",
+      "type": "note_vocale",
+      "nom": "Message d’un collègue",
+      "texte": "J’entends des détonations. Quelqu’un sait ce qui se passe ?",
+      "etiquette": "scenario",
+      "suivant": "tir-3",
+      "source": {"diapo": 15}
+    },
+    {
+      "id": "tir-3",
+      "type": "question",
+      "format": "choix_unique",
+      "texte": "Quel est le bon réflexe ?",
+      "choix": [
+        {"id": "a", "libelle": "Je vérifie l’information officielle.", "correct": true, "retour": "Exact. Le bruit seul ne permet pas de conclure ; fiez-vous au circuit officiel et suivez les consignes.", "suivant": "tir-4"}
+      ],
+      "source": {"diapo": 15}
+    },
+    {
+      "id": "tir-4",
+      "type": "message",
+      "de": "christian",
+      "texte": "Le champ de tir de l’armée burkinabè est situé entre le poste principal et la route nationale. Avant un exercice, l’armée informe la Sûreté.",
+      "suivant": "tir-5",
+      "source": {"diapo": 15}
+    },
+    {
+      "id": "tir-5",
+      "type": "question",
+      "format": "choix_unique",
+      "texte": "Comment l’information sur un exercice planifié est-elle relayée ?",
+      "choix": [
+        {"id": "a", "libelle": "La Sûreté informe les HOD.", "correct": true, "retour": "Oui. Les HOD, c’est-à-dire les chefs de département, reçoivent l’information.", "suivant": "tir-6"}
+      ],
+      "source": {"diapo": 15}
+    },
+    {
+      "id": "tir-6",
+      "type": "carte",
+      "variante": "retenir",
+      "titre": "À retenir",
+      "texte": "Des tirs peuvent correspondre à un exercice militaire planifié. Ne supposez rien à partir du bruit seul : vérifiez l’information officielle et suivez les consignes.",
+      "suivant": "tir-fin",
+      "source": {"diapo": 15}
+    },
+    {
+      "id": "tir-fin",
+      "type": "fin_lecon",
+      "texte": "Vous savez maintenant éviter deux erreurs : paniquer sans vérifier et vous exposer pour enquêter."
+    }
+  ]
+}

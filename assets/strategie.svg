@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 360">
+  <rect width="800" height="360" fill="#e9f1f3"/>
+  <path d="M82 288V98l318-58 318 58v190" fill="none" stroke="#003b4d" stroke-width="10"/>
+  <path d="M135 288V132l265-48 265 48v156" fill="none" stroke="#c0592b" stroke-width="9" stroke-dasharray="18 12"/>
+  <rect x="338" y="200" width="124" height="88" rx="4" fill="#003b4d"/>
+  <circle cx="400" cy="244" r="18" fill="#fff"/>
+  <g font-family="Arial,sans-serif" font-size="22" font-weight="700" text-anchor="middle">
+    <text x="110" y="330" fill="#003b4d">DÉTECTER</text>
+    <text x="300" y="330" fill="#003b4d">DISSUADER</text>
+    <text x="500" y="330" fill="#003b4d">RETARDER</text>
+    <text x="690" y="330" fill="#003b4d">RÉAGIR</text>
+  </g>
+</svg>

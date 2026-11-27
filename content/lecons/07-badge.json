@@ -1,0 +1,113 @@
+{
+  "id": "07-badge",
+  "numero": 4,
+  "titre": "Le badge",
+  "debut": "badge-1",
+  "noeuds": [
+    {
+      "id": "badge-1",
+      "type": "message",
+      "de": "christian",
+      "texte": "Il est 5h50. Vous arrivez au poste de contrôle pour prendre votre service. Votre badge est au fond de votre poche.",
+      "etiquette": "scenario",
+      "suivant": "badge-2",
+      "source": {"diapo": 14}
+    },
+    {
+      "id": "badge-2",
+      "type": "message_transfere",
+      "de": "agent-controle",
+      "nom": "Agent au poste de contrôle",
+      "texte": "Bonjour. Je dois pouvoir vérifier votre autorisation d’accès.",
+      "etiquette": "scenario",
+      "suivant": "badge-3",
+      "source": {"diapo": 14}
+    },
+    {
+      "id": "badge-3",
+      "type": "question",
+      "format": "choix_unique",
+      "texte": "Que faites-vous ?",
+      "critique": true,
+      "choix": [
+        {
+          "id": "a",
+          "libelle": "Je porte mon badge bien visible.",
+          "correct": true,
+          "retour": "Exactement. Le contrôle est immédiat et vous pouvez poursuivre.",
+          "suivant": "badge-4"
+        },
+        {
+          "id": "b",
+          "libelle": "J’attends que l’agent me le demande.",
+          "correct": false,
+          "retour": "Tant que le badge n’est pas visible, l’agent ne peut pas confirmer votre accès. Sortez-le et portez-le bien visible.",
+          "suivant": "badge-4"
+        }
+      ],
+      "source": {"diapo": 14}
+    },
+    {
+      "id": "badge-4",
+      "type": "carte",
+      "variante": "retenir",
+      "titre": "À retenir",
+      "texte": "Employé ou visiteur, chacun porte son badge visiblement et entièrement apparent sur le site.",
+      "suivant": "badge-5",
+      "source": {"diapo": 14}
+    },
+    {
+      "id": "badge-5",
+      "type": "message",
+      "de": "christian",
+      "texte": "Il existe une seule exception temporaire. Voyons si vous la repérez.",
+      "suivant": "badge-6",
+      "source": {"diapo": 14}
+    },
+    {
+      "id": "badge-6",
+      "type": "question",
+      "format": "choix_unique",
+      "texte": "Quand pouvez-vous placer temporairement le badge dans votre poche ?",
+      "choix": [
+        {"id": "a", "libelle": "Seulement en cas de risque concret.", "correct": true, "retour": "Bien vu. Ce sont les trois motifs autorisés, uniquement pendant la tâche concernée.", "suivant": "badge-7"},
+        {"id": "d", "libelle": "Dès que je préfère le ranger.", "correct": false, "retour": "Une préférence personnelle ne suffit pas. Il faut un risque concret de dommage, de perte ou de blessure.", "suivant": "badge-7"}
+      ],
+      "source": {"diapo": 14}
+    },
+    {
+      "id": "badge-7",
+      "type": "message_transfere",
+      "de": "visiteur",
+      "nom": "Visiteur",
+      "texte": "Ma visite est terminée. Je peux garder ce badge pour ma prochaine venue ?",
+      "etiquette": "scenario",
+      "suivant": "badge-8",
+      "source": {"diapo": 14}
+    },
+    {
+      "id": "badge-8",
+      "type": "question",
+      "format": "choix_unique",
+      "texte": "Le visiteur doit rendre son badge en quittant le site.",
+      "choix": [
+        {"id": "vrai", "libelle": "Oui, il rend son badge en partant.", "correct": true, "retour": "Exact. Le badge visiteur est rendu au départ.", "suivant": "badge-9"}
+      ],
+      "source": {"diapo": 14}
+    },
+    {
+      "id": "badge-9",
+      "type": "carte",
+      "variante": "succes",
+      "titre": "Réflexe acquis",
+      "texte": "Badge visible. Exception uniquement si la tâche expose à un dommage, une perte ou une blessure. Badge visiteur rendu au départ.",
+      "suivant": "badge-fin",
+      "source": {"diapo": 14}
+    },
+    {
+      "id": "badge-fin",
+      "type": "fin_lecon",
+      "texte": "Le badge est votre première preuve d’autorisation sur le site."
+    }
+  ]
+}

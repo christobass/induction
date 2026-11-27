@@ -1,0 +1,64 @@
+{
+  "id": "11-rumeurs",
+  "numero": 8,
+  "titre": "Rumeurs et fausses informations",
+  "debut": "rumeur-1",
+  "noeuds": [
+    {
+      "id": "rumeur-1",
+      "type": "message_transfere",
+      "de": "collegue",
+      "nom": "Message transféré par un collègue",
+      "texte": "Alerte ! Ne sortez pas ! Faites suivre immédiatement à tout le monde.",
+      "etiquette": "scenario",
+      "suivant": "rumeur-2",
+      "source": {"diapo": 17}
+    },
+    {
+      "id": "rumeur-2",
+      "type": "message",
+      "de": "christian",
+      "texte": "Le message ne cite aucune source. Vous ne savez pas qui l’a rédigé ni quand.",
+      "etiquette": "scenario",
+      "suivant": "rumeur-3",
+      "source": {"diapo": 17}
+    },
+    {
+      "id": "rumeur-3",
+      "type": "branchement",
+      "format": "choix_unique",
+      "texte": "Que faites-vous ?",
+      "critique": true,
+      "choix": [
+        {"id": "a", "libelle": "Je le transfère par précaution.", "correct": false, "retour": "Le message se propage sans preuve et peut créer une inquiétude inutile. Dans le doute, ne diffusez pas.", "suivant": "rumeur-4"},
+        {"id": "b", "libelle": "Je le signale sans le rediffuser.", "correct": true, "retour": "C’est le bon réflexe. La Sûreté peut vérifier la source et revenir avec une information correcte.", "suivant": "rumeur-4"}
+      ],
+      "source": {"diapo": 17}
+    },
+    {
+      "id": "rumeur-4",
+      "type": "question",
+      "format": "choix_unique",
+      "texte": "Quels réflexes appliquez-vous face à une information de sécurité incertaine ?",
+      "choix": [
+        {"id": "a", "libelle": "Je signale sans diffuser, puis j’attends.", "correct": true, "retour": "Exactement. Ne pas diffuser, signaler, puis attendre l’information vérifiée.", "suivant": "rumeur-5"},
+        {"id": "d", "libelle": "Je le rends plus alarmant et le partage.", "correct": false, "retour": "Ne diffusez pas une information incertaine. Signalez-la à la Sûreté et attendez son retour.", "suivant": "rumeur-5"}
+      ],
+      "source": {"diapo": 17}
+    },
+    {
+      "id": "rumeur-5",
+      "type": "carte",
+      "variante": "succes",
+      "titre": "Dans le doute",
+      "texte": "Je ne diffuse pas. Je signale à la Sûreté. J’attends l’information vérifiée.",
+      "suivant": "rumeur-fin",
+      "source": {"diapo": 17}
+    },
+    {
+      "id": "rumeur-fin",
+      "type": "fin_lecon",
+      "texte": "Une information non vérifiée s’arrête avec vous."
+    }
+  ]
+}

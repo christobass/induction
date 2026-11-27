@@ -1,0 +1,74 @@
+{
+  "id": "05-urgence",
+  "numero": 2,
+  "titre": "En cas d’urgence : qui appeler",
+  "debut": "urgence-1",
+  "noeuds": [
+    {
+      "id": "urgence-1",
+      "type": "message",
+      "de": "christian",
+      "texte": "Pendant une activité, une personne fait un malaise près de vous. Vous êtes le premier à constater la situation.",
+      "etiquette": "scenario",
+      "suivant": "urgence-2",
+      "source": {"diapo": 12}
+    },
+    {
+      "id": "urgence-2",
+      "type": "question",
+      "format": "choix_unique",
+      "texte": "Quel est votre premier réflexe de communication ?",
+      "critique": true,
+      "choix": [
+        {"id": "a", "libelle": "J’alerte la salle de contrôle d’urgence.", "correct": true, "retour": "Exact. Elle coordonne la réponse adaptée.", "suivant": "urgence-3"}
+      ],
+      "source": {"diapo": 12}
+    },
+    {
+      "id": "urgence-3",
+      "type": "carte",
+      "variante": "urgence",
+      "titre": "Contact d’urgence",
+      "texte": "Téléphone : {{urgence.telephone}}. Radio : {{urgence.radio}}. WhatsApp : {{urgence.whatsapp}}.",
+      "contactUrgence": true,
+      "suivant": "urgence-4",
+      "source": {"diapo": 12}
+    },
+    {
+      "id": "urgence-4",
+      "type": "question",
+      "format": "choix_unique",
+      "texte": "Quels moyens permettent de joindre la salle de contrôle d’urgence ?",
+      "choix": [
+        {"id": "a", "libelle": "Téléphone, radio ou WhatsApp d’urgence.", "correct": true, "retour": "Parfait. Utilisez l’un des trois canaux officiels disponibles.", "suivant": "urgence-5"},
+        {"id": "d", "libelle": "J’utilise un groupe non officiel.", "correct": false, "retour": "Restez sur les canaux officiels : téléphone, radio ou WhatsApp d’urgence.", "suivant": "urgence-5"}
+      ],
+      "source": {"diapo": 12}
+    },
+    {
+      "id": "urgence-5",
+      "type": "question",
+      "format": "choix_unique",
+      "texte": "Où pouvez-vous retrouver le numéro si vous ne l’avez pas mémorisé ?",
+      "critique": true,
+      "choix": [
+        {"id": "a", "libelle": "Le numéro figure sur mon badge.", "correct": true, "retour": "Exact. Le numéro est imprimé sur votre badge. Enregistrez-le aussi dans votre téléphone.", "suivant": "urgence-6"}
+      ],
+      "source": {"diapo": 12}
+    },
+    {
+      "id": "urgence-6",
+      "type": "carte",
+      "variante": "succes",
+      "titre": "Réflexe acquis",
+      "texte": "Donnez l’alerte sans attendre par un canal officiel. Gardez le contact d’urgence disponible sur votre badge et dans votre téléphone.",
+      "suivant": "urgence-fin",
+      "source": {"diapo": 12}
+    },
+    {
+      "id": "urgence-fin",
+      "type": "fin_lecon",
+      "texte": "En situation d’urgence, quelques secondes gagnées peuvent faciliter la réponse."
+    }
+  ]
+}

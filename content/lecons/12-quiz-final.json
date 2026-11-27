@@ -1,0 +1,307 @@
+{
+  "id": "12-quiz-final",
+  "numero": 9,
+  "titre": "Quiz final",
+  "debut": "quiz-intro",
+  "noeuds": [
+    {
+      "id": "quiz-intro",
+      "type": "message",
+      "de": "christian",
+      "texte": "Dernière étape. Je vais vous proposer 15 situations tirées au hasard. Les choix changent d’ordre à chaque nouvelle tentative.",
+      "suivant": "quiz-lancement",
+      "source": {"diapo": 18}
+    },
+    {
+      "id": "quiz-lancement",
+      "type": "quiz",
+      "nombre": 15,
+      "source": {"diapo": 18}
+    },
+    {
+      "id": "quiz-conclusion",
+      "type": "message",
+      "de": "christian",
+      "texte": "C’est terminé. Plus que le score, retenez surtout les décisions qui protègent immédiatement les personnes.",
+      "suivant": "quiz-recap",
+      "source": {"diapo": 18}
+    },
+    {
+      "id": "quiz-recap",
+      "type": "carte",
+      "variante": "retenir",
+      "titre": "Les réflexes essentiels",
+      "texte": "Badge visible. Zéro alcool. Urgence signalée par un canal officiel. Alarme : abri le plus proche. Déplacement préparé avant le départ. Information douteuse : ne pas diffuser, signaler à la Sûreté.",
+      "suivant": "quiz-fin",
+      "source": {"diapos": [12, 13, 14, 16, 17]}
+    },
+    {
+      "id": "quiz-fin",
+      "type": "fin_lecon",
+      "texte": "Merci pour votre attention. La sécurité reste l’affaire de tous, chaque jour."
+    }
+  ],
+  "banqueQuestions": [
+    {
+      "id": "q06",
+      "texte": "Une caméra repère une approche. Quel principe s’applique ?",
+      "choix": [
+        {"id": "a", "libelle": "Détecter", "correct": true, "retour": "Exact."},
+        {"id": "b", "libelle": "Retarder", "correct": false, "retour": "Les barrières physiques retardent ; la caméra détecte."},
+        {"id": "c", "libelle": "Réagir", "correct": false, "retour": "La réaction intervient après la détection."}
+      ],
+      "source": {"diapo": 11}
+    },
+    {
+      "id": "q07",
+      "texte": "Quel est l’effet recherché d’une présence de sécurité visible ?",
+      "choix": [
+        {"id": "a", "libelle": "Dissuader", "correct": true, "retour": "Exact."},
+        {"id": "b", "libelle": "Masquer les accès", "correct": false, "retour": "Non. Une présence visible sert à dissuader."},
+        {"id": "c", "libelle": "Remplacer les communications", "correct": false, "retour": "Non. Les communications restent nécessaires."}
+      ],
+      "source": {"diapo": 11}
+    },
+    {
+      "id": "q08",
+      "texte": "À quoi servent les clôtures multicouches, les barrières et les HESCO ?",
+      "choix": [
+        {"id": "a", "libelle": "À retarder une progression", "correct": true, "retour": "Exact."},
+        {"id": "b", "libelle": "À vérifier une rumeur", "correct": false, "retour": "Non. Ces protections physiques servent à retarder."},
+        {"id": "c", "libelle": "À activer le dispositif de suivi", "correct": false, "retour": "Non. Elles appartiennent aux protections physiques."}
+      ],
+      "source": {"diapo": 11}
+    },
+    {
+      "id": "q09",
+      "texte": "Dans la stratégie, qu’est-ce qu’une QRF ?",
+      "choix": [
+        {"id": "a", "libelle": "Une force de réaction rapide", "correct": true, "retour": "Exact."},
+        {"id": "b", "libelle": "Une liste des visiteurs", "correct": false, "retour": "Non. QRF désigne une force de réaction rapide."},
+        {"id": "c", "libelle": "Un type d’alarme sonore", "correct": false, "retour": "Non. Il s’agit d’une force d’intervention."}
+      ],
+      "source": {"diapo": 11}
+    },
+    {
+      "id": "q10",
+      "texte": "Une personne fait un malaise. Quel est votre premier réflexe de communication ?",
+      "critique": true,
+      "choix": [
+        {"id": "a", "libelle": "Contacter immédiatement la salle de contrôle d’urgence", "correct": true, "retour": "Exact."},
+        {"id": "b", "libelle": "Attendre pour voir si elle se rétablit seule", "correct": false, "retour": "N’attendez pas. Donnez immédiatement l’alerte."},
+        {"id": "c", "libelle": "Publier un message dans un groupe informel", "correct": false, "retour": "Utilisez un canal officiel vers la salle de contrôle."}
+      ],
+      "source": {"diapo": 12}
+    },
+    {
+      "id": "q11",
+      "texte": "Où retrouvez-vous le contact d’urgence ?",
+      "critique": true,
+      "choix": [
+        {"id": "a", "libelle": "Sur votre badge d’accès", "correct": true, "retour": "Exact. Il doit aussi être enregistré dans votre téléphone."},
+        {"id": "b", "libelle": "Uniquement dans un bureau fermé", "correct": false, "retour": "Il est imprimé sur votre badge."},
+        {"id": "c", "libelle": "Seulement auprès d’un chauffeur", "correct": false, "retour": "Il figure sur votre badge d’accès."}
+      ],
+      "source": {"diapo": 12}
+    },
+    {
+      "id": "q12",
+      "texte": "Que devez-vous obtenir avant un déplacement hors site ?",
+      "critique": true,
+      "choix": [
+        {"id": "a", "libelle": "Votre dispositif personnel de suivi", "correct": true, "retour": "Exact."},
+        {"id": "b", "libelle": "Le dispositif d’un collègue pris sans prévenir", "correct": false, "retour": "Il doit être remis par le chauffeur ou la Sûreté."},
+        {"id": "c", "libelle": "Rien si le trajet est court", "correct": false, "retour": "La règle s’applique avant le déplacement hors site."}
+      ],
+      "source": {"diapo": 13}
+    },
+    {
+      "id": "q13",
+      "texte": "Comment activez-vous le dispositif de suivi ?",
+      "choix": [
+        {"id": "a", "libelle": "Maintenir le bouton latéral jusqu’au bip et vérifier le voyant", "correct": true, "retour": "Exact."},
+        {"id": "b", "libelle": "Appuyer trois secondes sur SOS", "correct": false, "retour": "Le bouton SOS sert à envoyer une alerte d’urgence."},
+        {"id": "c", "libelle": "Le secouer jusqu’à ce que le voyant s’allume", "correct": false, "retour": "Utilisez le bouton latéral jusqu’au bip."}
+      ],
+      "source": {"diapo": 13}
+    },
+    {
+      "id": "q14",
+      "texte": "Comment déclenchez-vous une alerte SOS sur le dispositif ?",
+      "critique": true,
+      "choix": [
+        {"id": "a", "libelle": "Maintenir le bouton rouge pendant trois secondes", "correct": true, "retour": "Exact."},
+        {"id": "b", "libelle": "Appuyer rapidement sur le bouton latéral", "correct": false, "retour": "Maintenez le bouton SOS rouge pendant trois secondes."},
+        {"id": "c", "libelle": "Éteindre le dispositif", "correct": false, "retour": "Cela n’envoie pas l’alerte SOS."}
+      ],
+      "source": {"diapo": 13}
+    },
+    {
+      "id": "q15",
+      "texte": "À la maison d’hébergement de Kossodo, quand une sortie sociale est-elle permise ?",
+      "choix": [
+        {"id": "a", "libelle": "Avec autorisation préalable du responsable de la Sûreté et chauffeur désigné", "correct": true, "retour": "Exact."},
+        {"id": "b", "libelle": "Dès que plusieurs collègues sortent ensemble", "correct": false, "retour": "Le groupe ne remplace pas l’autorisation et le chauffeur désigné."},
+        {"id": "c", "libelle": "Si la Sûreté est informée après le retour", "correct": false, "retour": "L’autorisation doit être préalable."}
+      ],
+      "source": {"diapo": 13}
+    },
+    {
+      "id": "q16",
+      "texte": "Comment le badge doit-il être porté sur le site ?",
+      "critique": true,
+      "choix": [
+        {"id": "a", "libelle": "Visible et entièrement apparent", "correct": true, "retour": "Exact."},
+        {"id": "b", "libelle": "Dans la poche jusqu’à ce qu’on le demande", "correct": false, "retour": "Il doit être visible en permanence, sauf exception liée à la tâche."},
+        {"id": "c", "libelle": "Dans un sac transparent", "correct": false, "retour": "Portez-le directement et visiblement."}
+      ],
+      "source": {"diapo": 14}
+    },
+    {
+      "id": "q17",
+      "texte": "Quand pouvez-vous placer temporairement le badge dans une poche ?",
+      "choix": [
+        {"id": "a", "libelle": "Si la tâche risque de l’endommager, de le perdre ou de provoquer une blessure", "correct": true, "retour": "Exact."},
+        {"id": "b", "libelle": "Quand vous préférez ne pas montrer votre photo", "correct": false, "retour": "Une préférence personnelle n’est pas une exception."},
+        {"id": "c", "libelle": "Pendant toute une journée chargée", "correct": false, "retour": "L’exception est temporaire et liée à une tâche précise."}
+      ],
+      "source": {"diapo": 14}
+    },
+    {
+      "id": "q18",
+      "texte": "Que fait un visiteur de son badge en quittant le site ?",
+      "choix": [
+        {"id": "a", "libelle": "Il le rend", "correct": true, "retour": "Exact."},
+        {"id": "b", "libelle": "Il le garde pour sa prochaine visite", "correct": false, "retour": "Le badge visiteur doit être rendu au départ."},
+        {"id": "c", "libelle": "Il le confie à un collègue", "correct": false, "retour": "Il doit être rendu selon la procédure de sortie."}
+      ],
+      "source": {"diapo": 14}
+    },
+    {
+      "id": "q19",
+      "texte": "Quel résultat d’alcoolémie permet de commencer un poste ?",
+      "critique": true,
+      "choix": [
+        {"id": "a", "libelle": "Zéro", "correct": true, "retour": "Exact. Tolérance zéro."},
+        {"id": "b", "libelle": "Une faible valeur si la personne se sent bien", "correct": false, "retour": "Le seuil reste zéro, quel que soit le ressenti."},
+        {"id": "c", "libelle": "Une faible valeur avec l’accord d’un collègue", "correct": false, "retour": "Aucun collègue ne peut modifier le seuil de zéro."}
+      ],
+      "source": {"diapo": 14}
+    },
+    {
+      "id": "q20",
+      "texte": "Conséquence d’un test supérieur à zéro pour un employé ?",
+      "choix": [
+        {"id": "a", "libelle": "Pas de prise de poste et procédure disciplinaire", "correct": true, "retour": "Exact."},
+        {"id": "b", "libelle": "Affectation automatique à une tâche simple", "correct": false, "retour": "L’employé n’est pas autorisé à commencer ses fonctions."},
+        {"id": "c", "libelle": "Simple rappel oral sans autre conséquence", "correct": false, "retour": "Une procédure disciplinaire est engagée."}
+      ],
+      "source": {"diapo": 14}
+    },
+    {
+      "id": "q21",
+      "texte": "Conséquence d’un test supérieur à zéro pour un visiteur ?",
+      "choix": [
+        {"id": "a", "libelle": "Accès refusé", "correct": true, "retour": "Exact."},
+        {"id": "b", "libelle": "Accès limité à une salle de réunion", "correct": false, "retour": "L’accès au site est refusé."},
+        {"id": "c", "libelle": "Accès autorisé avec un accompagnateur", "correct": false, "retour": "L’accompagnement ne change pas la règle."}
+      ],
+      "source": {"diapo": 14}
+    },
+    {
+      "id": "q22",
+      "texte": "Vous entendez des tirs. Quel réflexe appliquez-vous ?",
+      "choix": [
+        {"id": "a", "libelle": "Vérifier l’information officielle et suivre les consignes", "correct": true, "retour": "Exact."},
+        {"id": "b", "libelle": "Annoncer immédiatement une attaque", "correct": false, "retour": "Le bruit seul ne permet pas de conclure."},
+        {"id": "c", "libelle": "Aller vers le bruit pour enquêter", "correct": false, "retour": "Ne vous exposez pas ; consultez le circuit officiel."}
+      ],
+      "source": {"diapo": 15}
+    },
+    {
+      "id": "q23",
+      "texte": "À qui la Sûreté relaie-t-elle l’information d’un exercice du champ de tir ?",
+      "choix": [
+        {"id": "a", "libelle": "Aux chefs de département, ou HOD", "correct": true, "retour": "Exact."},
+        {"id": "b", "libelle": "Uniquement aux visiteurs", "correct": false, "retour": "Elle la relaie aux chefs de département."},
+        {"id": "c", "libelle": "À des groupes informels uniquement", "correct": false, "retour": "Un circuit officiel passe par les chefs de département."}
+      ],
+      "source": {"diapo": 15}
+    },
+    {
+      "id": "q24",
+      "texte": "Comment reconnaître l’alarme d’urgence du camp ?",
+      "critique": true,
+      "choix": [
+        {"id": "a", "libelle": "De fortes rafales interrompues, répétées par séries de trois", "correct": true, "retour": "Exact."},
+        {"id": "b", "libelle": "Une sonnerie continue et faible", "correct": false, "retour": "Le signal est fort, interrompu et répété par séries de trois."},
+        {"id": "c", "libelle": "Trois messages WhatsApp", "correct": false, "retour": "L’alarme est un signal sonore en rafales."}
+      ],
+      "source": {"diapo": 16}
+    },
+    {
+      "id": "q25",
+      "texte": "Que faites-vous immédiatement lorsque l’alarme retentit ?",
+      "critique": true,
+      "choix": [
+        {"id": "a", "libelle": "Rejoindre l’abri le plus proche", "correct": true, "retour": "Exact."},
+        {"id": "b", "libelle": "Terminer la tâche en cours", "correct": false, "retour": "La tâche attend. Rejoignez immédiatement l’abri le plus proche."},
+        {"id": "c", "libelle": "Traverser le camp pour retrouver un collègue", "correct": false, "retour": "Ne vous exposez pas davantage. Prenez l’abri le plus proche."}
+      ],
+      "source": {"diapo": 16}
+    },
+    {
+      "id": "q26",
+      "texte": "Quand devez-vous repérer les abris du camp ?",
+      "choix": [
+        {"id": "a", "libelle": "À l’avance, avant toute urgence", "correct": true, "retour": "Exact."},
+        {"id": "b", "libelle": "Seulement après le déclenchement de l’alarme", "correct": false, "retour": "Repérez-les à l’avance pour ne pas perdre de temps."},
+        {"id": "c", "libelle": "Uniquement lors d’une visite guidée", "correct": false, "retour": "Vous devez connaître leur emplacement avant une urgence."}
+      ],
+      "source": {"diapo": 16}
+    },
+    {
+      "id": "q27",
+      "texte": "Vous devez entrer ou sortir pendant la fermeture du camp. Que faites-vous ?",
+      "critique": true,
+      "choix": [
+        {"id": "a", "libelle": "Informer la Sûreté à l’avance", "correct": true, "retour": "Exact."},
+        {"id": "b", "libelle": "Se présenter directement à la barrière", "correct": false, "retour": "Prévenez la Sûreté avant le déplacement."},
+        {"id": "c", "libelle": "Prévenir uniquement un collègue", "correct": false, "retour": "Le collègue ne remplace pas l’information donnée à la Sûreté."}
+      ],
+      "source": {"diapo": 16}
+    },
+    {
+      "id": "q28",
+      "texte": "Vous recevez une alerte sans source identifiable. Que faites-vous ?",
+      "critique": true,
+      "choix": [
+        {"id": "a", "libelle": "Je ne la rediffuse pas", "correct": true, "retour": "Exact."},
+        {"id": "b", "libelle": "Je la transfère par précaution", "correct": false, "retour": "La rediffusion peut créer une inquiétude injustifiée."},
+        {"id": "c", "libelle": "Je la rends plus alarmante", "correct": false, "retour": "N’ajoutez rien et ne diffusez pas l’information incertaine."}
+      ],
+      "source": {"diapo": 17}
+    },
+    {
+      "id": "q29",
+      "texte": "À qui transmettez-vous une information de sécurité incertaine ?",
+      "critique": true,
+      "choix": [
+        {"id": "a", "libelle": "Au Département Sûreté pour vérification", "correct": true, "retour": "Exact."},
+        {"id": "b", "libelle": "À tous vos contacts", "correct": false, "retour": "Ne la diffusez pas. Signalez-la à la Sûreté."},
+        {"id": "c", "libelle": "À un groupe informel pour obtenir un vote", "correct": false, "retour": "Un vote ne vérifie pas une source."}
+      ],
+      "source": {"diapo": 17}
+    },
+    {
+      "id": "q30",
+      "texte": "Quels systèmes soutiennent la réaction à un incident ?",
+      "choix": [
+        {"id": "a", "libelle": "Radios, téléphones satellites et alarmes d’urgence", "correct": true, "retour": "Exact."},
+        {"id": "b", "libelle": "Uniquement les messages personnels", "correct": false, "retour": "La stratégie prévoit des systèmes de communication fiables."},
+        {"id": "c", "libelle": "Seulement les clôtures", "correct": false, "retour": "Les clôtures retardent ; les communications soutiennent la réaction."}
+      ],
+      "source": {"diapo": 11}
+    }
+  ]
+}

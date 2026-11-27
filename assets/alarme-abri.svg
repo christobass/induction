@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 360">
+  <rect width="800" height="360" fill="#e9f1f3"/>
+  <path d="M70 280h660" stroke="#003b4d" stroke-width="8"/>
+  <path d="M492 280V160l94-70 94 70v120Z" fill="#003b4d"/>
+  <rect x="565" y="204" width="48" height="76" fill="#fff"/>
+  <path d="M106 145h80l36 50-36 50h-80l-36-50Z" fill="#c0592b"/>
+  <path d="M250 155q60 40 0 80M294 128q100 67 0 134" fill="none" stroke="#c0592b" stroke-width="10" stroke-linecap="round"/>
+  <path d="m380 210 72 0" stroke="#003b4d" stroke-width="12"/>
+  <path d="m430 180 35 30-35 30" fill="none" stroke="#003b4d" stroke-width="12"/>
+  <text x="586" y="325" fill="#003b4d" font-family="Arial,sans-serif" font-size="24" font-weight="700" text-anchor="middle">ABRI LE PLUS PROCHE</text>
+</svg>

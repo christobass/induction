@@ -1,0 +1,113 @@
+{
+  "id": "10-alarme",
+  "numero": 7,
+  "titre": "Alarme, abris et fermeture",
+  "debut": "alarme-1",
+  "noeuds": [
+    {
+      "id": "alarme-1",
+      "type": "message",
+      "de": "christian",
+      "texte": "Vous êtes au camp lorsqu’un signal retentit : de fortes rafales interrompues, répétées par séries de trois.",
+      "etiquette": "scenario",
+      "suivant": "alarme-2",
+      "source": {"diapo": 16}
+    },
+    {
+      "id": "alarme-2",
+      "type": "message_transfere",
+      "de": "notification",
+      "nom": "Alerte du camp",
+      "texte": "ALARME · fortes rafales interrompues · trois par trois",
+      "etiquette": "scenario",
+      "suivant": "alarme-3",
+      "source": {"diapo": 16}
+    },
+    {
+      "id": "alarme-3",
+      "type": "question",
+      "format": "choix_unique",
+      "texte": "Que faites-vous en premier ?",
+      "critique": true,
+      "choix": [
+        {
+          "id": "a",
+          "libelle": "Je rejoins l’abri le plus proche.",
+          "correct": true,
+          "retour": "Exactement. Vous ne perdez pas de temps à traverser le camp pour chercher un autre abri.",
+          "suivant": "alarme-4"
+        }
+      ],
+      "source": {"diapo": 16}
+    },
+    {
+      "id": "alarme-4",
+      "type": "carte",
+      "variante": "retenir",
+      "titre": "À retenir",
+      "texte": "Au signal d’alarme, rejoignez immédiatement l’abri le plus proche. Repérez les abris avant d’en avoir besoin.",
+      "suivant": "alarme-4b",
+      "source": {"diapo": 16}
+    },
+    {
+      "id": "alarme-4b",
+      "type": "illustration",
+      "src": "./assets/alarme-abri.svg",
+      "alt": "Une alarme émet des rafales et une flèche indique l’abri le plus proche",
+      "legende": "{{camp.nombreAbris}} — {{camp.planDetaille}}.",
+      "suivant": "alarme-5",
+      "source": {"diapo": 16}
+    },
+    {
+      "id": "alarme-5",
+      "type": "question",
+      "format": "choix_unique",
+      "texte": "Quel enchaînement appliquez-vous lorsque l’alarme retentit ?",
+      "choix": [
+        {"id": "a", "libelle": "Signal, abri proche, puis consignes.", "correct": true, "retour": "Parfait. Signal, abri le plus proche, puis consignes.", "suivant": "alarme-6"},
+        {"id": "b", "libelle": "Je termine ma tâche avant de bouger.", "correct": false, "retour": "L’action doit être immédiate : reconnaissez le signal, rejoignez l’abri le plus proche, puis suivez les consignes.", "suivant": "alarme-6"}
+      ],
+      "source": {"diapo": 16}
+    },
+    {
+      "id": "alarme-6",
+      "type": "message",
+      "de": "christian",
+      "texte": "Autre situation : vous devez entrer ou sortir du camp pendant {{camp.fermeture}}.",
+      "etiquette": "scenario",
+      "suivant": "alarme-7",
+      "source": {"diapo": 16}
+    },
+    {
+      "id": "alarme-7",
+      "type": "question",
+      "format": "choix_unique",
+      "texte": "Quel est le bon réflexe ?",
+      "critique": true,
+      "choix": [
+        {
+          "id": "a",
+          "libelle": "J’informe la Sûreté à l’avance.",
+          "correct": true,
+          "retour": "Oui. La Sûreté doit être prévenue avant l’entrée ou la sortie.",
+          "suivant": "alarme-8"
+        }
+      ],
+      "source": {"diapo": 16}
+    },
+    {
+      "id": "alarme-8",
+      "type": "carte",
+      "variante": "succes",
+      "titre": "Réflexe acquis",
+      "texte": "Reconnaissez l’alarme, gagnez l’abri le plus proche et informez la Sûreté à l’avance pour tout mouvement pendant la fermeture.",
+      "suivant": "alarme-fin",
+      "source": {"diapo": 16}
+    },
+    {
+      "id": "alarme-fin",
+      "type": "fin_lecon",
+      "texte": "Vous savez maintenant agir sans perdre de temps."
+    }
+  ]
+}

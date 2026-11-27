@@ -1,0 +1,23 @@
+{
+  "titre": "Parlons sûreté",
+  "tutoiement": false,
+  "modePublic": true,
+  "donneesSensibles": {
+    "urgence": {
+      "telephone": "",
+      "whatsapp": "",
+      "radio": "",
+      "telephonePublic": "le numéro d’urgence imprimé sur votre badge",
+      "whatsappPublic": "le contact WhatsApp d’urgence communiqué sur le site",
+      "radioPublic": "le canal radio d’urgence communiqué sur le site"
+    },
+    "camp": {
+      "fermeture": "",
+      "fermeturePublique": "les heures de fermeture communiquées sur le site",
+      "nombreAbris": "",
+      "nombreAbrisPublic": "les abris de sécurité prévus sur le site",
+      "planDetaille": "",
+      "planPublic": "repérez à l’avance l’abri le plus proche de votre zone de travail"
+    }
+  }
+}

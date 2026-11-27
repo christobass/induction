@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "lecons": [
+    {"id": "04-strategie", "numero": 1, "titre": "Détecter, Dissuader, Retarder, Réagir", "duree": 3, "fichier": "./content/lecons/04-strategie.json"},
+    {"id": "05-urgence", "numero": 2, "titre": "En cas d’urgence : qui appeler", "duree": 3, "fichier": "./content/lecons/05-urgence.json"},
+    {"id": "06-deplacements", "numero": 3, "titre": "Se déplacer en sécurité", "duree": 4, "fichier": "./content/lecons/06-deplacements.json"},
+    {"id": "07-badge", "numero": 4, "titre": "Le badge", "duree": 3, "fichier": "./content/lecons/07-badge.json"},
+    {"id": "08-alcool", "numero": 5, "titre": "Tolérance zéro alcool", "duree": 3, "fichier": "./content/lecons/08-alcool.json"},
+    {"id": "09-champ-tir", "numero": 6, "titre": "Le champ de tir voisin", "duree": 3, "fichier": "./content/lecons/09-champ-tir.json"},
+    {"id": "10-alarme", "numero": 7, "titre": "Alarme, abris et fermeture", "duree": 4, "fichier": "./content/lecons/10-alarme.json"},
+    {"id": "11-rumeurs", "numero": 8, "titre": "Rumeurs et fausses informations", "duree": 3, "fichier": "./content/lecons/11-rumeurs.json"},
+    {"id": "12-quiz-final", "numero": 9, "titre": "Quiz final", "duree": 7, "fichier": "./content/lecons/12-quiz-final.json"}
+  ]
+}

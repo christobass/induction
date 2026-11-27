@@ -1,0 +1,93 @@
+{
+  "id": "06-deplacements",
+  "numero": 3,
+  "titre": "Se déplacer en sécurité",
+  "debut": "deplacement-1",
+  "noeuds": [
+    {
+      "id": "deplacement-1",
+      "type": "message",
+      "de": "christian",
+      "texte": "Un chauffeur vous attend pour un déplacement hors site. Vous montez dans le véhicule, puis vous réalisez que vous n’avez pas reçu votre dispositif de suivi personnel.",
+      "etiquette": "scenario",
+      "suivant": "deplacement-2",
+      "source": {"diapo": 13}
+    },
+    {
+      "id": "deplacement-2",
+      "type": "question",
+      "format": "choix_unique",
+      "texte": "Que faites-vous avant le départ ?",
+      "critique": true,
+      "choix": [
+        {"id": "a", "libelle": "Je récupère le dispositif avant de partir.", "correct": true, "retour": "Exact. Vous devez l’avoir avant tout déplacement hors site.", "suivant": "deplacement-3"}
+      ],
+      "source": {"diapo": 13}
+    },
+    {
+      "id": "deplacement-3",
+      "type": "illustration",
+      "src": "./assets/dispositif-suivi.svg",
+      "alt": "Schéma d’un dispositif de suivi avec voyant, bouton latéral et bouton SOS rouge",
+      "legende": "Le voyant confirme l’activation ; le bouton SOS rouge sert en cas d’urgence.",
+      "suivant": "deplacement-4",
+      "source": {"diapo": 13}
+    },
+    {
+      "id": "deplacement-4",
+      "type": "question",
+      "format": "choix_unique",
+      "texte": "Comment préparez-vous le dispositif avant le départ ?",
+      "choix": [
+        {"id": "a", "libelle": "Je l’active, puis je vérifie le voyant.", "correct": true, "retour": "Exact. Réception, activation jusqu’au bip, puis vérification du voyant.", "suivant": "deplacement-5"},
+        {"id": "b", "libelle": "Je l’active pendant le trajet.", "correct": false, "retour": "Préparez-le avant le départ : recevez-le, activez-le jusqu’au bip, puis vérifiez le voyant.", "suivant": "deplacement-5"}
+      ],
+      "source": {"diapo": 13}
+    },
+    {
+      "id": "deplacement-5",
+      "type": "question",
+      "format": "choix_unique",
+      "texte": "En cas d’urgence pendant le déplacement, comment déclenchez-vous le SOS ?",
+      "critique": true,
+      "choix": [
+        {"id": "a", "libelle": "Je maintiens le bouton SOS trois secondes.", "correct": true, "retour": "Oui. L’alerte est alors envoyée directement à la salle de contrôle d’urgence.", "suivant": "deplacement-6"}
+      ],
+      "source": {"diapo": 13}
+    },
+    {
+      "id": "deplacement-6",
+      "type": "message_transfere",
+      "de": "collegue",
+      "nom": "Collègue à la maison d’hébergement",
+      "texte": "On sort dîner en ville ? Le chauffeur n’est pas disponible, mais ce n’est pas loin.",
+      "etiquette": "scenario",
+      "suivant": "deplacement-7",
+      "source": {"diapo": 13}
+    },
+    {
+      "id": "deplacement-7",
+      "type": "question",
+      "format": "choix_unique",
+      "texte": "Quelle réponse applique les règles de la maison d’hébergement de Kossodo ?",
+      "choix": [
+        {"id": "a", "libelle": "Je reste sans chauffeur ni autorisation.", "correct": true, "retour": "Exact. Les sorties se font avec un chauffeur désigné, et une sortie sociale exige l’autorisation préalable du responsable de la Sûreté.", "suivant": "deplacement-8"}
+      ],
+      "source": {"diapo": 13}
+    },
+    {
+      "id": "deplacement-8",
+      "type": "carte",
+      "variante": "retenir",
+      "titre": "À retenir",
+      "texte": "Hors site : dispositif reçu et activé. À Kossodo : sortie avec chauffeur désigné ; sortie sociale uniquement après autorisation du responsable de la Sûreté.",
+      "suivant": "deplacement-fin",
+      "source": {"diapo": 13}
+    },
+    {
+      "id": "deplacement-fin",
+      "type": "fin_lecon",
+      "texte": "Le bon réflexe se prend avant le départ, jamais une fois le trajet commencé."
+    }
+  ]
+}

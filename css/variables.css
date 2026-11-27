@@ -1,0 +1,75 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap');
+
+:root {
+  color-scheme: light dark;
+  --petrole-900: #003b4d;
+  --petrole-800: #1a5663;
+  --petrole-100: #d8e8ed;
+  --orange-700: #b85a35;
+  --orange-600: #d87854;
+  --orange-100: #fceee7;
+  --terre: #8b6f47;
+  --terre-clair: #f5f0e8;
+  --accent: #f4a261;
+  --vert-700: #2d7a52;
+  --vert-100: #e3f5eb;
+  --rouge-700: #c44a46;
+  --rouge-100: #fce9e8;
+  --encre: #1a2228;
+  --encre-douce: #5a6b74;
+  --fond: #f8f9fa;
+  --surface: #ffffff;
+  --surface-2: #f5f7f8;
+  --bordure: #d4dfe3;
+  --bordure-douce: #e8eef1;
+  --ombre-subtile: 0 1px 3px rgb(0 59 77 / 6%);
+  --ombre: 0 8px 24px rgb(0 59 77 / 8%);
+  --rayon-bulle: 16px;
+  --rayon-card: 12px;
+  --rayon-bouton: 10px;
+  --largeur-app: 680px;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-feature-settings: 'tnum' on, 'lnum' on;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --encre: #f0f4f5;
+    --encre-douce: #b4c3c8;
+    --fond: #0f1518;
+    --surface: #1a2228;
+    --surface-2: #222d33;
+    --bordure: #3a4a51;
+    --bordure-douce: #2d3b42;
+    --petrole-100: #1e4650;
+    --orange-100: #3d2419;
+    --terre-clair: #2d2619;
+    --vert-100: #1d3d2d;
+    --rouge-100: #3d2423;
+    --ombre-subtile: 0 1px 3px rgb(0 0 0 / 20%);
+    --ombre: 0 8px 24px rgb(0 0 0 / 25%);
+    --petrole-800: #6ec4d9;
+    --orange-600: #f49872;
+    --orange-700: #ffad8a;
+    --accent: #ffb879;
+    --terre: #b59968;
+    --vert-700: #7adda2;
+    --rouge-700: #ff9d99;
+  }
+}
+
+* { box-sizing: border-box; }
+html, body { min-height: 100%; }
+body {
+  margin: 0;
+  background: var(--fond);
+  color: var(--encre);
+  font-size: .9375rem;
+}
+button, input { font: inherit; }
+button { letter-spacing: 0; }
+button:focus-visible, input:focus-visible, [tabindex]:focus-visible {
+  outline: 3px solid var(--orange-600);
+  outline-offset: 3px;
+}
+[hidden] { display: none !important; }

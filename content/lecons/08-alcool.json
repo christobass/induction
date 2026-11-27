@@ -1,0 +1,81 @@
+{
+  "id": "08-alcool",
+  "numero": 5,
+  "titre": "Tolérance zéro alcool",
+  "debut": "alcool-1",
+  "noeuds": [
+    {
+      "id": "alcool-1",
+      "type": "message",
+      "de": "christian",
+      "texte": "Au début de votre poste, un test d’alcool est organisé. Le résultat affiché est légèrement supérieur à zéro.",
+      "etiquette": "scenario",
+      "suivant": "alcool-2",
+      "source": {"diapo": 14}
+    },
+    {
+      "id": "alcool-2",
+      "type": "question",
+      "format": "choix_unique",
+      "texte": "Quel résultat est accepté pour commencer le travail ?",
+      "critique": true,
+      "choix": [
+        {"id": "a", "libelle": "Seul un résultat à zéro est accepté.", "correct": true, "retour": "Exact. La politique applique une tolérance zéro.", "suivant": "alcool-3"}
+      ],
+      "source": {"diapo": 14}
+    },
+    {
+      "id": "alcool-3",
+      "type": "message",
+      "de": "christian",
+      "texte": "Les tests peuvent être aléatoires ou systématiques, et ils sont réalisés au début des postes.",
+      "suivant": "alcool-4",
+      "source": {"diapo": 14}
+    },
+    {
+      "id": "alcool-4",
+      "type": "question",
+      "format": "choix_unique",
+      "texte": "Que se passe-t-il pour un employé dont le résultat est supérieur à zéro ?",
+      "choix": [
+        {"id": "a", "libelle": "Il ne prend pas son poste.", "correct": true, "retour": "C’est exact. Une procédure disciplinaire est également engagée.", "suivant": "alcool-5"}
+      ],
+      "source": {"diapo": 14}
+    },
+    {
+      "id": "alcool-5",
+      "type": "message_transfere",
+      "de": "visiteur",
+      "nom": "Visiteur",
+      "texte": "Je ne suis ici que pour une courte réunion. La règle peut-elle être assouplie ?",
+      "etiquette": "scenario",
+      "suivant": "alcool-6",
+      "source": {"diapo": 14}
+    },
+    {
+      "id": "alcool-6",
+      "type": "question",
+      "format": "choix_unique",
+      "texte": "Un visiteur au-dessus de zéro se voit refuser l’accès au site.",
+      "critique": true,
+      "choix": [
+        {"id": "vrai", "libelle": "Oui, l’accès lui est refusé.", "correct": true, "retour": "Exact. La durée de la visite ne change pas la règle.", "suivant": "alcool-7"}
+      ],
+      "source": {"diapo": 14}
+    },
+    {
+      "id": "alcool-7",
+      "type": "carte",
+      "variante": "retenir",
+      "titre": "Tolérance zéro",
+      "texte": "Résultat accepté : zéro. Employé : pas de prise de poste et procédure disciplinaire. Visiteur : accès refusé.",
+      "suivant": "alcool-fin",
+      "source": {"diapo": 14}
+    },
+    {
+      "id": "alcool-fin",
+      "type": "fin_lecon",
+      "texte": "La règle est simple, identique à chaque contrôle et sans interprétation personnelle."
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "id": "04-strategie",
+  "numero": 1,
+  "titre": "Détecter, Dissuader, Retarder, Réagir",
+  "debut": "strategie-1",
+  "noeuds": [
+    {
+      "id": "strategie-1",
+      "type": "message",
+      "de": "christian",
+      "texte": "Une personne tente fictivement de s’approcher d’une zone contrôlée. Plusieurs couches de sécurité vont agir, chacune avec un rôle différent.",
+      "etiquette": "scenario",
+      "suivant": "strategie-2",
+      "source": {"diapo": 11}
+    },
+    {
+      "id": "strategie-2",
+      "type": "illustration",
+      "src": "./assets/strategie.svg",
+      "alt": "Schéma des quatre étapes : détecter, dissuader, retarder et réagir",
+      "legende": "Les quatre principes fonctionnent ensemble.",
+      "etiquette": "scenario",
+      "suivant": "strategie-3",
+      "source": {"diapo": 11}
+    },
+    {
+      "id": "strategie-3",
+      "type": "question",
+      "format": "choix_unique",
+      "texte": "Une caméra ou un drone repère l’approche. Quelle étape est en action ?",
+      "choix": [
+        {"id": "a", "libelle": "C’est l’étape « Détecter ».", "correct": true, "retour": "Oui. La surveillance et le renseignement servent à détecter.", "suivant": "strategie-4"}
+      ],
+      "source": {"diapo": 11}
+    },
+    {
+      "id": "strategie-4",
+      "type": "question",
+      "format": "choix_unique",
+      "texte": "Une patrouille visible peut faire renoncer la personne. Quelle étape ?",
+      "choix": [
+        {"id": "a", "libelle": "C’est l’étape « Dissuader ».", "correct": true, "retour": "Exact. Une présence visible peut décourager le passage à l’acte.", "suivant": "strategie-5"}
+      ],
+      "source": {"diapo": 11}
+    },
+    {
+      "id": "strategie-5",
+      "type": "message",
+      "de": "christian",
+      "texte": "Les clôtures à plusieurs couches, les portes renforcées et les bastions HESCO servent à retarder. Un HESCO est une protection modulaire remplie de terre.",
+      "suivant": "strategie-6",
+      "source": {"diapo": 11}
+    },
+    {
+      "id": "strategie-6",
+      "type": "question",
+      "format": "choix_unique",
+      "texte": "La police ou l’armée intervient comme QRF. Que signifie QRF dans ce contexte ?",
+      "choix": [
+        {"id": "a", "libelle": "QRF : une force de réaction rapide.", "correct": true, "retour": "Exact. La QRF est mobilisée pour répondre rapidement à un incident.", "suivant": "strategie-7"}
+      ],
+      "source": {"diapo": 11}
+    },
+    {
+      "id": "strategie-7",
+      "type": "carte",
+      "variante": "retenir",
+      "titre": "Les quatre couches",
+      "texte": "Détecter par la surveillance et l’information. Dissuader par la présence et les relations. Retarder par les barrières. Réagir grâce aux plans, aux abris, aux communications et aux forces d’intervention.",
+      "suivant": "strategie-fin",
+      "source": {"diapo": 11}
+    },
+    {
+      "id": "strategie-fin",
+      "type": "fin_lecon",
+      "texte": "Aucune couche ne suffit seule. Leur combinaison protège le site."
+    }
+  ]
+}
